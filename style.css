@@ -15,3 +15,96 @@ header {
     padding: 24px 15px;
     border-bottom: 4px solid #650414;
 }
+header h1 {
+    margin: 0 0 6px 0;
+    font-size: 28px;
+    color: #ffffff;
+}
+
+header p {
+    margin: 0;
+    font-size: 14px;
+    color: #be9564;
+}
+
+nav {
+    background-color: #2f2930;
+    text-align: center;
+    padding: 12px 10px;
+    border-bottom: 2px solid #6275a9;
+}
+
+nav a {
+    color: #f1f2f6;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 8px 16px;
+    margin: 0 4px;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+nav a:hover {
+    background-color: #650414;
+    color: #ffffff;
+}
+
+nav a.active {
+    background-color: #650414;
+    color: #c8cddc;
+    border: 1px solid #be9564;
+}
+.card {
+    background-color: #B8B0B0;
+    max-width: 720px;
+    margin: 28px auto;
+    padding: 25px;
+    border: 2px solid #6275a9;
+    border-radius: 8px;
+}
+
+.project-card {
+    background-color: #1a2544;
+    color: #f1f2f6;
+    border: 1px solid #6275a9;
+    border-left: 5px solid #650414;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 18px;
+    text-align: center;
+}
+
+.project-img {
+    width: 100%;
+    max-width: 320px;
+    height: 180px;
+    object-fit: cover;
+    border: 2px solid #be9564;
+    border-radius: 6px;
+    margin-bottom: 12px;
+}
+
+.project-body h3 {
+    color: #be9564;
+    margin: 0 0 8px 0;
+    font-size: 17px;
+}
+
+.project-body p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #e3e5ec;
+}
+
+/*footer*/
+footer {
+    background-color: #1a2544;
+    color: #c8cddc;
+    text-align: center;
+    padding: 16px;
+    margin-top: 40px;
+    border-top: 3px solid #650414;
+    font-size: 13px;
+}
