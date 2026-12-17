@@ -3,93 +3,189 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About - My Portfolio</title>
+    <title>About | Shahrin Shoukat Bristi</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <!--header-->
     <header>
-        <h1>Shahrin Shoukat Bristi</h1>
-        <p>Personal Portfolio </p>
+        <div class="topbar">
+            <a href="index.html" class="brand">Bristi<span>.</span></a>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="about.html" class="active">About</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="socials">
+                <a href="https://github.com/brishtish" target="_blank" aria-label="GitHub profile">
+                    <img src="images/github.svg" alt="GitHub profile icon">
+                </a>
+                <a href="https://www.linkedin.com/in/shahrin-shoukat-bristi-1a2999356/" target="_blank" aria-label="LinkedIn profile">
+                    <img src="images/linkedin.svg" alt="LinkedIn profile icon">
+                </a>
+            </div>
+        </div>
     </header>
 
-    <!--nav-->
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="about.html" class="active">About</a>
-        <a href="projects.html">Projects</a>
-        <a href="contact.html">Contact</a>
-    </nav>
+    <!--main-->
+    <main>
+        <!--intro-->
+        <section class="card">
+            <h1>About Me</h1>
+            <p class="lead-text">
+                I'm Shahrin Shoukat Bristi, a Computer Science &amp; Engineering student at Leading University
+                in Sylhet, graduating in 2027. I'm naturally curious and pretty experimental with what I learn,
+                so instead of sticking to one corner of tech, I've explored object-oriented Java programs,
+                Flutter mobile apps, and even built a small compiler with Bangla-style keywords to see how code
+                works underneath.
+            </p>
+            <p class="lead-text">
+                Lately, I've been leaning more into machine learning and computer vision. As part of a research
+                team at DeepNetLab, I'm currently working on an ongoing brain MRI classification project,
+                studying how different neural network models recognize tumor patterns in medical scans.
+            </p>
+            <p class="lead-text">
+                Away from coursework and projects, you'll usually find me doodling, watching movies, reading
+                books, or playing mystery-themed games. I love the way detective stories hide clues in plain
+                sight, which is what pushed me to start prototyping my own mystery game, Case Zero.
+            </p>
+        </section>
 
-    <!--personal and education-->
-    <section class="card">
-        <h2>About Me</h2>
-        <div class="info">
-            <h3>Personal Information</h3>
-            <p><strong>Name:</strong> Shahrin Shoukat Bristi</p>
-            <p><strong>Department:</strong> Computer Science &amp; Engineering</p>
-            <p><strong>University:</strong>Leading University</p>
+        <!--personal info and education timeline-->
+        <div class="grid-2">
+            <section class="card">
+                <h2>Personal Info</h2>
+                <ul class="info-list">
+                    <li><span>Name</span><strong>Shahrin Shoukat Bristi</strong></li>
+                    <li><span>Department</span><strong>Computer Science &amp; Engineering</strong></li>
+                    <li><span>University</span><strong>Leading University, Sylhet</strong></li>
+                    <li><span>Location</span><strong>Sylhet, Bangladesh</strong></li>
+                    <li><span>Email</span><strong>shahrinshoukat@gmail.com</strong></li>
+                </ul>
+            </section>
+
+            <section class="card">
+                <h2>Educational Background</h2>
+                <ul class="timeline">
+                    <li>
+                        <small>2023 - 2027 (Expected)</small>
+                        <h3>B.Sc. (Hons.) in CSE</h3>
+                        <p>Leading University, Sylhet (118 / 160 credits)</p>
+                    </li>
+                    <li>
+                        <small>2022</small>
+                        <h3>Higher Secondary Certificate (HSC)</h3>
+                        <p>Moinuddin Ideal Women's College, Sylhet</p>
+                    </li>
+                    <li>
+                        <small>2020</small>
+                        <h3>Secondary School Certificate (SSC)</h3>
+                        <p>PDB High School, Sylhet</p>
+                    </li>
+                </ul>
+            </section>
         </div>
 
-        <div class="info">
-            <h3>Educational Background</h3>
-            <p><strong>B.Sc. in CSE:</strong> Leading University (Ongoing)</p>
-            <p><strong>HSC:</strong> Moinuddin Women's College</p>
-            <p><strong>SSC:</strong> PDB High School</p>
+        <!--technical and personal skills-->
+        <div class="grid-2">
+            <section class="card">
+                <h2>Technical Skills</h2>
+                <ul class="skills-grid">
+                    <li class="skill-item">
+                        <div class="skill-head"><span>HTML &amp; CSS</span><span>90%</span></div>
+                        <div class="bar-track"><div class="bar-fill w-90"></div></div>
+                    </li>
+                    <li class="skill-item">
+                        <div class="skill-head"><span>Java (OOP)</span><span>85%</span></div>
+                        <div class="bar-track"><div class="bar-fill w-85"></div></div>
+                    </li>
+                    <li class="skill-item">
+                        <div class="skill-head"><span>C / C++</span><span>80%</span></div>
+                        <div class="bar-track"><div class="bar-fill w-80"></div></div>
+                    </li>
+                    <li class="skill-item">
+                        <div class="skill-head"><span>Flutter &amp; Dart</span><span>75%</span></div>
+                        <div class="bar-track"><div class="bar-fill w-75"></div></div>
+                    </li>
+                    <li class="skill-item">
+                        <div class="skill-head"><span>Python &amp; ML</span><span>75%</span></div>
+                        <div class="bar-track"><div class="bar-fill w-75"></div></div>
+                    </li>
+                    <li class="skill-item">
+                        <div class="skill-head"><span>SQL &amp; Supabase</span><span>70%</span></div>
+                        <div class="bar-track"><div class="bar-fill w-70"></div></div>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="card">
+                <h2>Personal Skills</h2>
+                <ul class="personal-list">
+                    <li>Problem solving</li>
+                    <li>Working in a team</li>
+                    <li>Clear communication</li>
+                    <li>Picking up new tools quickly</li>
+                    <li>Experimenting with new ideas</li>
+                    <li>Attention to visual details</li>
+                </ul>
+            </section>
         </div>
-    </section>
 
-    <!--skills list-->
-    <section class="card">
-        <h2>My Skills</h2>
-        <ul class="skills-list">
-            <li>HTML5 &amp; Semantic Page Structure</li>
-            <li>CSS3 Styling, Colors &amp; Layouts</li>
-            <li>C / C++ &amp; Java Programming</li>
-            <li>Flutter UI Design Basics</li>
-            <li>Problem Solving &amp; Debugging</li>
-        </ul>
-    </section>
+        <!--academic table-->
+        <section class="card">
+            <h2>Academic Results</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Qualification</th>
+                            <th>Institution</th>
+                            <th>Year</th>
+                            <th>Result</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>B.Sc. (Hons.) in CSE</td>
+                            <td>Leading University, Sylhet</td>
+                            <td>2027 (Expected)</td>
+                            <td>CGPA 3.71 / 4.00 (118/160 credits)</td>
+                        </tr>
+                        <tr>
+                            <td>HSC</td>
+                            <td>Moinuddin Ideal Women's College, Sylhet</td>
+                            <td>2022</td>
+                            <td>GPA 4.42 / 5.00</td>
+                        </tr>
+                        <tr>
+                            <td>SSC</td>
+                            <td>PDB High School, Sylhet</td>
+                            <td>2020</td>
+                            <td>GPA 4.33 / 5.00</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
 
-    <!--academic table-->
-    <section class="card">
-        <h2>Academic Results &amp; Achievements</h2>
-        <table>
-            <thead>
-                <tr>
-                    <th>Exam / Course</th>
-                    <th>Institution</th>
-                    <th>Year</th>
-                    <th>Result / Status</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td>SSC</td>
-                    <td>PDB High School</td>
-                    <td>2020</td>
-                    <td>GPA 4.33</td>
-                </tr>
-                <tr>
-                    <td>HSC</td>
-                    <td>Moinuddin Women's College</td>
-                    <td>2022</td>
-                    <td>GPA 4.43</td>
-                </tr>
-                <tr>
-                    <td>B.Sc. in CSE</td>
-                    <td>Leading University</td>
-                    <td>2023</td>
-                    <td>Ongoing</td>
-                </tr>
-            </tbody>
-        </table>
-    </section>
+        <div class="btn-group about-actions">
+            <a href="projects.html" class="btn btn-submit">Explore Projects</a>
+            <a href="contact.html" class="btn btn-outline">Get in Touch</a>
+        </div>
+    </main>
 
     <!--footer-->
     <footer>
-        <p>&copy; 2026 Shahrin Shoukat Bristi. All rights reserved.</p>
+        <div class="footer-row">
+            <p>&copy; 2026 Shahrin Shoukat Bristi</p>
+            <div class="footer-links">
+                <a href="https://github.com/brishtish" target="_blank">GitHub</a>
+                <a href="https://www.linkedin.com/in/shahrin-shoukat-bristi-1a2999356/" target="_blank">LinkedIn</a>
+                <span class="footer-email" data-email="shahrinshoukat@gmail.com" title="shahrinshoukat@gmail.com">Email</span>
+            </div>
+        </div>
     </footer>
 
 </body>

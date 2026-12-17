@@ -3,68 +3,180 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projects - My Portfolio</title>
+    <title>Projects | Shahrin Shoukat Bristi</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <!--header-->
     <header>
-        <h1>Shahrin Shoukat Bristi</h1>
-        <p>Personal Portfolio</p>
+        <div class="topbar">
+            <a href="index.html" class="brand">Bristi<span>.</span></a>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="projects.html" class="active">Projects</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="socials">
+                <a href="https://github.com/brishtish" target="_blank" aria-label="GitHub profile">
+                    <img src="images/github.svg" alt="GitHub profile icon">
+                </a>
+                <a href="https://www.linkedin.com/in/shahrin-shoukat-bristi-1a2999356/" target="_blank" aria-label="LinkedIn profile">
+                    <img src="images/linkedin.svg" alt="LinkedIn profile icon">
+                </a>
+            </div>
+        </div>
     </header>
 
-    <!--nav-->
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="projects.html" class="active">Projects</a>
-        <a href="contact.html">Contact</a>
-    </nav>
+    <!--main-->
+    <main>
+        <!--main 3 projects-->
+        <section class="card">
+            <h1>My Projects</h1>
+            <p class="subtitle">A few things I've built across compilers, mobile apps, and mystery games.</p>
 
-    <!--projects section-->
-    <section class="card">
-        <h2>My Projects</h2>
-        <p class="subtitle">A few projects I have worked on</p>
+            <!--project 1-->
+            <article class="project-row" id="bangla-script">
+                <div class="project-media">
+                    <img src="images/bangla-script.png" alt="Screenshot of the Bangla Script terminal menu showing lexer, parser, and target code options" class="project-img">
+                </div>
+                <div class="project-info">
+                    <p class="project-label">Compiler Design</p>
+                    <h3>BanglaScript</h3>
+                    <p>
+                        A small programming language where you write code using Bangla keywords in English
+                        letters. I put together the lexer, parser, semantic checks, and target code generation
+                        so it handles variables, loops, conditions, and print statements cleanly.
+                    </p>
+                    <p class="tech-line">Java &middot; Python &middot; Lexer &amp; Parser</p>
+                    <div class="project-links">
+                        <a href="https://github.com/brishtish/compiler_design" target="_blank" class="project-link">View on GitHub</a>
+                        <a href="https://www.linkedin.com/feed/update/urn:li:activity:7509301712545865728/" target="_blank" class="project-link">See post on LinkedIn</a>
+                    </div>
+                </div>
+            </article>
 
-        <!--project 1-->
-        <div class="project-card">
-            <div class="project-body">
-                <h3>1. Case Zero</h3>
+            <!--project 2-->
+            <article class="project-row" id="campus-connect">
+                <div class="project-media">
+                    <div class="phone-frame">
+                        <div class="phone-notch"></div>
+                        <img src="images/campus-connect.jpeg" alt="Splash screen of the Campus Connect Flutter app showing the graduation cap logo">
+                    </div>
+                </div>
+                <div class="project-info">
+                    <p class="project-label">Mobile App</p>
+                    <h3>Campus Connect</h3>
+                    <p>
+                        A university app my team built so teachers and students can organize project tasks in
+                        one place. Students can browse posted tasks, apply to join, and check whether their
+                        application was accepted without chasing messages everywhere.
+                    </p>
+                    <p class="tech-line">Flutter &middot; Dart &middot; Supabase &middot; PostgreSQL</p>
+                    <div class="project-links">
+                        <a href="https://github.com/brishtish/campusconnect" target="_blank" class="project-link">View on GitHub</a>
+                    </div>
+                </div>
+            </article>
+
+            <!--project 3-->
+            <article class="project-row" id="case-zero">
+                <div class="project-media">
+                    <img src="images/case-zero.png" alt="Welcome screen of the Case Zero mystery app showing a magnifying glass and Get Started button" class="project-img">
+                </div>
+                <div class="project-info">
+                    <p class="project-label">Mystery Game App</p>
+                    <h3>Case Zero</h3>
+                    <p>
+                        A murder-mystery deduction game inspired by Murdle. You sign in, look through a case
+                        file, tap suspect and weapon cards for hints, and piece together who did what before
+                        locking in your answer.
+                    </p>
+                    <p class="tech-line">Flutter &middot; Dart &middot; Supabase</p>
+                    <div class="project-links">
+                        <a href="https://github.com/brishtish/case_zero" target="_blank" class="project-link">View on GitHub</a>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <!--more projects and research-->
+        <section class="card">
+            <h2>More Projects &amp; Research</h2>
+            <p class="subtitle">Other builds, web pages, and research work I've been part of.</p>
+
+            <details class="more-item">
+                <summary>
+                    <span>Blood Bank Management System</span>
+                    <span class="item-badge">Java OOP</span>
+                </summary>
                 <p>
-                    A detective mystery puzzle app inspired by Murdle where players inspect clues,
-                    suspects, and weapons to solve each case.
+                    A menu-driven Java console program built with object-oriented classes to manage blood
+                    donors, patient requests, available stock by blood group, and staff records.
                 </p>
-            </div>
-        </div>
+                <a href="https://github.com/brishtish/Blood_bank_management_System-Java-" target="_blank">View on GitHub</a>
+            </details>
 
-        <!--project 2-->
-        <div class="project-card">
-            <div class="project-body">
-                <h3>2. Web Technology Forms &amp; Profile Card</h3>
+            <details class="more-item">
+                <summary>
+                    <span>Login &amp; Registration Forms</span>
+                    <span class="item-badge">HTML &amp; CSS</span>
+                </summary>
                 <p>
-                    A collection of clean login, registration, and profile card pages built using
-                    standard HTML5 and custom CSS styling.
+                    Clean login and sign-up pages built with plain HTML5 validation, POST forms, and custom
+                    dark styling.
                 </p>
-            </div>
-        </div>
+                <a href="https://github.com/brishtish/forms-using-html-and-css" target="_blank">View on GitHub</a>
+            </details>
 
-        <!--project 3-->
-        <div class="project-card">
-  
-            <div class="project-body">
-                <h3>3. CampusConnect</h3>
+            <details class="more-item">
+                <summary>
+                    <span>Student Profile Card</span>
+                    <span class="item-badge">HTML &amp; CSS</span>
+                </summary>
                 <p>
-                    A student portal concept designed to organize campus updates, course notes,
-                    and student profiles in one place.
+                    A neat single-card profile page showing a photo, short bio, education details, and contact
+                    info using pure HTML and CSS.
                 </p>
-            </div>
-        </div>
-    </section>
+                <a href="https://github.com/brishtish/Profile_Card-web_tech-" target="_blank">View on GitHub</a>
+            </details>
+
+            <details class="more-item">
+                <summary>
+                    <span>Vehicle CO&#8322; Emission Prediction</span>
+                    <span class="item-badge">Research Project</span>
+                </summary>
+                <p>
+                    A group AI project using multiple linear regression to estimate a car's CO&#8322; emissions
+                    from its engine size and combined fuel consumption.
+                </p>
+            </details>
+
+            <details class="more-item">
+                <summary>
+                    <span>Brain MRI Classification (DeepNetLab)</span>
+                    <span class="item-badge">Ongoing Research</span>
+                </summary>
+                <p>
+                    Ongoing group research at DeepNetLab where we compare how neural networks like VGG and
+                    ResNet tell apart brain tumor types from MRI scan images.
+                </p>
+                <a href="contact.html">Ask about my research</a>
+            </details>
+        </section>
+    </main>
 
     <!--footer-->
     <footer>
-        <p>&copy; 2026 Shahrin Shoukat Bristi. All rights reserved.</p>
+        <div class="footer-row">
+            <p>&copy; 2026 Shahrin Shoukat Bristi</p>
+            <div class="footer-links">
+                <a href="https://github.com/brishtish" target="_blank">GitHub</a>
+                <a href="https://www.linkedin.com/in/shahrin-shoukat-bristi-1a2999356/" target="_blank">LinkedIn</a>
+                <span class="footer-email" data-email="shahrinshoukat@gmail.com" title="shahrinshoukat@gmail.com">Email</span>
+            </div>
+        </div>
     </footer>
 
 </body>

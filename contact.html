@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Shahrin Shoukat Bristi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!--header-->
+    <header>
+        <div class="topbar">
+            <a href="index.html" class="brand">Bristi<span>.</span></a>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+            <div class="socials">
+                <a href="https://github.com/brishtish" target="_blank" aria-label="GitHub profile">
+                    <img src="images/github.svg" alt="GitHub profile icon">
+                </a>
+                <a href="https://www.linkedin.com/in/shahrin-shoukat-bristi-1a2999356/" target="_blank" aria-label="LinkedIn profile">
+                    <img src="images/linkedin.svg" alt="LinkedIn profile icon">
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!--main-->
+    <main>
+        <div class="contact-layout">
+            <!--contact details card-->
+            <aside class="card">
+                <h2>Get in Touch</h2>
+                <p class="subtitle">Have a question about a project or research? Feel free to say hi.</p>
+
+                <div class="contact-box">
+                    <h3>Email</h3>
+                    <p><a href="mailto:shahrinshoukat@gmail.com">shahrinshoukat@gmail.com</a></p>
+                </div>
+
+                <div class="contact-box">
+                    <h3>Location</h3>
+                    <p>Sylhet, Bangladesh</p>
+                </div>
+
+                <div class="contact-box">
+                    <h3>GitHub</h3>
+                    <p><a href="https://github.com/brishtish" target="_blank">github.com/brishtish</a></p>
+                </div>
+
+                <div class="contact-box">
+                    <h3>LinkedIn</h3>
+                    <p><a href="https://www.linkedin.com/in/shahrin-shoukat-bristi-1a2999356/" target="_blank">Shahrin Shoukat Bristi</a></p>
+                </div>
+            </aside>
+
+            <!--contact form card-->
+            <section class="card">
+                <h2>Send a Message</h2>
+                <p class="subtitle">Fill in your details below and hit Submit.</p>
+
+                <form action="#" method="POST" onsubmit="alert('Thank you! Your message has been submitted.'); return false;">
+
+                    <!--text input-->
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+                    <!--email input-->
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                    <!--dropdown-->
+                    <label for="department">Department or Course:</label>
+                    <select id="department" name="department" required>
+                        <option value="" disabled selected>-- Select Department --</option>
+                        <option value="cse">Computer Science &amp; Engineering</option>
+                        <option value="eee">Electrical &amp; Electronic Engineering</option>
+                        <option value="ce">Civil Engineering</option>
+                        <option value="bba">Business Administration</option>
+                        <option value="english">English</option>
+                        <option value="other">Other</option>
+                    </select>
+
+                    <!--checkboxes-->
+                    <label>Select Interests:</label>
+                    <div class="options">
+                        <input type="checkbox" id="web" name="interests" value="web_design">
+                        <label for="web" class="label-inline">Web Design</label>
+
+                        <input type="checkbox" id="prog" name="interests" value="programming">
+                        <label for="prog" class="label-inline">Programming</label>
+
+                        <input type="checkbox" id="db" name="interests" value="database">
+                        <label for="db" class="label-inline">Database</label>
+
+                        <input type="checkbox" id="research" name="interests" value="research">
+                        <label for="research" class="label-inline">Research</label>
+                    </div>
+
+                    <!--radio buttons-->
+                    <label>Reason for Reaching Out:</label>
+                    <div class="options">
+                        <input type="radio" id="reason_collab" name="reason" value="collaboration" required>
+                        <label for="reason_collab" class="label-inline">Project Collaboration</label>
+
+                        <input type="radio" id="reason_research" name="reason" value="research">
+                        <label for="reason_research" class="label-inline">Research Inquiry</label>
+
+                        <input type="radio" id="reason_feedback" name="reason" value="feedback">
+                        <label for="reason_feedback" class="label-inline">General Feedback</label>
+                    </div>
+
+                    <!--textarea-->
+                    <label for="message">Message or Feedback:</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Write your message here" required></textarea>
+
+                    <!--buttons-->
+                    <div class="btn-group">
+                        <input type="submit" value="Submit" class="btn btn-submit">
+                        <input type="reset" value="Reset" class="btn btn-reset">
+                    </div>
+
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <!--footer-->
+    <footer>
+        <div class="footer-row">
+            <p>&copy; 2026 Shahrin Shoukat Bristi</p>
+            <div class="footer-links">
+                <a href="https://github.com/brishtish" target="_blank">GitHub</a>
+                <a href="https://www.linkedin.com/in/shahrin-shoukat-bristi-1a2999356/" target="_blank">LinkedIn</a>
+                <span class="footer-email" data-email="shahrinshoukat@gmail.com" title="shahrinshoukat@gmail.com">Email</span>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

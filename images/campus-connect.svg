@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340">
+  <rect width="600" height="340" fill="#484048"/>
+  <rect x="68" y="34" width="142" height="272" rx="14" fill="#1a2544" stroke="#be9564" stroke-width="3"/>
+  <rect x="229" y="34" width="142" height="272" rx="14" fill="#1a2544" stroke="#6275a9" stroke-width="3"/>
+  <rect x="390" y="34" width="142" height="272" rx="14" fill="#1a2544" stroke="#650414" stroke-width="3"/>
+  <rect x="84" y="60" width="110" height="26" rx="5" fill="#650414"/>
+  <text x="139" y="77" fill="#f1f2f6" font-family="Arial, sans-serif" font-size="11" font-weight="bold" text-anchor="middle">STUDENT</text>
+  <rect x="84" y="102" width="110" height="52" rx="6" fill="#2f2930"/>
+  <rect x="84" y="168" width="110" height="52" rx="6" fill="#2f2930"/>
+  <rect x="84" y="234" width="110" height="44" rx="6" fill="#be9564"/>
+  <text x="139" y="261" fill="#1a2544" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle">APPLY</text>
+  <rect x="245" y="60" width="110" height="26" rx="5" fill="#650414"/>
+  <text x="300" y="77" fill="#f1f2f6" font-family="Arial, sans-serif" font-size="11" font-weight="bold" text-anchor="middle">TASKS</text>
+  <rect x="245" y="104" width="110" height="72" rx="6" fill="#B8B0B0"/>
+  <rect x="245" y="192" width="110" height="72" rx="6" fill="#B8B0B0"/>
+  <rect x="406" y="60" width="110" height="26" rx="5" fill="#650414"/>
+  <text x="461" y="77" fill="#f1f2f6" font-family="Arial, sans-serif" font-size="11" font-weight="bold" text-anchor="middle">STATUS</text>
+  <circle cx="461" cy="148" r="28" fill="#be9564"/>
+  <text x="461" y="153" fill="#1a2544" font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">OK</text>
+  <text x="461" y="218" fill="#f1f2f6" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle">Campus</text>
+  <text x="461" y="236" fill="#be9564" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle">Connect</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340">
+  <rect width="600" height="340" fill="#1a2544"/>
+  <rect x="34" y="28" width="532" height="284" rx="10" fill="#2f2930" stroke="#6275a9" stroke-width="3"/>
+  <rect x="34" y="28" width="532" height="34" rx="10" fill="#650414"/>
+  <circle cx="58" cy="45" r="5" fill="#be9564"/>
+  <circle cx="76" cy="45" r="5" fill="#B8B0B0"/>
+  <circle cx="94" cy="45" r="5" fill="#6275a9"/>
+  <text x="300" y="50" fill="#f1f2f6" font-family="Courier New, monospace" font-size="14" font-weight="bold" text-anchor="middle">BanglaScript Compiler</text>
+  <text x="64" y="106" fill="#be9564" font-family="Courier New, monospace" font-size="17" font-weight="bold">dhori x = 10;</text>
+  <text x="64" y="138" fill="#f1f2f6" font-family="Courier New, monospace" font-size="17">jodi (x &gt; 5) {</text>
+  <text x="92" y="170" fill="#B8B0B0" font-family="Courier New, monospace" font-size="17">dekhao("Shothik");</text>
+  <text x="64" y="202" fill="#f1f2f6" font-family="Courier New, monospace" font-size="17">}</text>
+  <rect x="64" y="232" width="472" height="52" rx="6" fill="#1a2544" stroke="#be9564" stroke-width="1.5"/>
+  <text x="82" y="263" fill="#be9564" font-family="Courier New, monospace" font-size="16">&gt; Tokens OK | AST Built | Output: Shothik</text>
+</svg>

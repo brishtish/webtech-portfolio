@@ -3,44 +3,66 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home - My Portfolio</title>
+    <title>Shahrin Shoukat Bristi | Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
     <!--header-->
     <header>
-        <h1>Shahrin Shoukat Bristi</h1>
-        <p>Personal Portfolio</p>
+        <div class="topbar">
+            <a href="index.html" class="brand">Bristi<span>.</span></a>
+            <nav>
+                <a href="index.html" class="active">Home</a>
+                <a href="about.html">About</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="socials">
+                <a href="https://github.com/brishtish" target="_blank" aria-label="GitHub profile">
+                    <img src="images/github.svg" alt="GitHub profile icon">
+                </a>
+                <a href="https://www.linkedin.com/in/shahrin-shoukat-bristi-1a2999356/" target="_blank" aria-label="LinkedIn profile">
+                    <img src="images/linkedin.svg" alt="LinkedIn profile icon">
+                </a>
+            </div>
+        </div>
     </header>
 
-    <nav>
-        <a href="index.html" class="active">Home</a>
-        <a href="about.html">About</a>
-        <a href="projects.html">Projects</a>
-        <a href="contact.html">Contact</a>
-    </nav>
-
-    <!--main section-->
-    <section class="card home-section">
-       <img src="images/profile.svg" alt="Profile Photo" class="profile-img"> 
-        <h2>Welcome to My Portfolio</h2>
-        <p class="intro">
-            Hello! I am a Computer Science &amp; Engineering student currently learning Web Technology.
-            I enjoy designing clean, creative web pages using HTML and CSS and building mystery-themed
-            apps and simple software projects.
-        </p>
-
-        <div class="btn-group">
-            <a href="about.html" class="btn btn-submit">About Me</a>
-            <a href="projects.html" class="btn btn-reset">View Projects</a>
-        </div>
-    </section>
+    <!--main-->
+    <main>
+        <section class="card home-card">
+            <img src="images/profile.svg" alt="Profile avatar for Shahrin Shoukat Bristi" class="profile-img">
+            <div class="home-text">
+                <h1>Hi, I'm Bristi.</h1>
+                <p>
+                    I'm Shahrin Shoukat Bristi, a CSE undergraduate at Leading University in Sylhet.
+                    I build Flutter apps, experiment with compiler design, and work on machine learning
+                    research at DeepNetLab.
+                </p>
+                <p>
+                    Outside of coding, I love mystery-themed games and would really like to build one
+                    of my own someday. Take a look around to see what I've been working on.
+                </p>
+                <div class="btn-group">
+                    <a href="projects.html" class="btn btn-submit">Explore Projects</a>
+                    <a href="contact.html" class="btn btn-outline">Get in Touch</a>
+                </div>
+            </div>
+        </section>
+    </main>
 
     <!--footer-->
     <footer>
-        <p>&copy; 2026 Shahrin Shoukat Bristi. All rights reserved.</p>
+        <div class="footer-row">
+            <p>&copy; 2026 Shahrin Shoukat Bristi</p>
+            <div class="footer-links">
+                <a href="https://github.com/brishtish" target="_blank">GitHub</a>
+                <a href="https://www.linkedin.com/in/shahrin-shoukat-bristi-1a2999356/" target="_blank">LinkedIn</a>
+                <span class="footer-email" data-email="shahrinshoukat@gmail.com" title="shahrinshoukat@gmail.com">Email</span>
+            </div>
+        </div>
     </footer>
 
-    
 </body>
 </html>
