@@ -6,8 +6,8 @@
 }
 
 html {
-    scrollbar-width: thin;
-    scrollbar-color: #650414 #2f2930;
+    scrollbar-width: auto;
+    scrollbar-color: #650414 #08090d;
     cursor: url("images/cursor-dot.svg") 11 11, auto;
 }
 
